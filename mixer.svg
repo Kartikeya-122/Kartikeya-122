@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0221"/><stop offset=".55" stop-color="#1b1055"/><stop offset="1" stop-color="#0b3c5d"/></linearGradient>
+<linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#ff6ec7"/><stop offset=".5" stop-color="#ffd166"/><stop offset="1" stop-color="#4cc9f0"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern>
+<style>
+.vu{transform-box:fill-box;transform-origin:bottom;animation:vu .9s ease-in-out infinite alternate}
+@keyframes vu{0%{transform:scaleY(.55)}40%{transform:scaleY(.9)}70%{transform:scaleY(.7)}100%{transform:scaleY(1)}}
+.cap{animation:rise 1.6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(120px)}to{transform:none}}
+.led{animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+</style></defs>
+<rect width="1000" height="300" rx="20" fill="url(#bg)"/><rect width="1000" height="300" rx="20" fill="url(#grid)"/>
+<text x="30" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="url(#tx)">THE MIXING DESK</text>
+<text x="970" y="40" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#7d86c4">REC  ·  skills on the faders</text>
+<circle class="led" cx="765" cy="36" r="5" fill="#ff4d6d"/>
+<rect x="36.0" y="58" width="105.5" height="222" rx="10" fill="#ffffff" fill-opacity=".03" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="70.8" cy="82" r="9" fill="#14123a" stroke="#4cc9f0" stroke-opacity=".7"/><line x1="70.8" y1="82" x2="76.8" y2="82.0" stroke="#4cc9f0" stroke-width="2"/>
+<g class="vu" style="animation-delay:-0.85s;animation-duration:0.81s">
+<rect x="102.8" y="231.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="221.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="211.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="201.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="191.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="181.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="171.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="161.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="151.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="102.8" y="141.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+<rect x="102.8" y="131.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+<rect x="102.8" y="121.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+</g>
+<rect x="68.8" y="100" width="4" height="140" rx="2" fill="#05040f"/>
+<g class="cap" style="animation-delay:0.00s"><rect x="57.8" y="109.8" width="26" height="14" rx="3" fill="#d9dbe8"/><rect x="57.8" y="115.8" width="26" height="2" fill="#4cc9f0"/></g>
+<text x="88.8" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#cfd6ff" letter-spacing="1">PYTHON</text>
+<rect x="153.5" y="58" width="105.5" height="222" rx="10" fill="#ffffff" fill-opacity=".03" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="188.2" cy="82" r="9" fill="#14123a" stroke="#ff6ec7" stroke-opacity=".7"/><line x1="188.2" y1="82" x2="194.2" y2="81.1" stroke="#ff6ec7" stroke-width="2"/>
+<g class="vu" style="animation-delay:-0.31s;animation-duration:0.63s">
+<rect x="220.2" y="231.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="221.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="211.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="201.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="191.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="181.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="171.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="161.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="151.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="220.2" y="141.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+<rect x="220.2" y="131.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+</g>
+<rect x="186.2" y="100" width="4" height="140" rx="2" fill="#05040f"/>
+<g class="cap" style="animation-delay:0.12s"><rect x="175.2" y="118.2" width="26" height="14" rx="3" fill="#d9dbe8"/><rect x="175.2" y="124.2" width="26" height="2" fill="#ff6ec7"/></g>
+<text x="206.2" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#cfd6ff" letter-spacing="1">RAG / LLMs</text>
+<rect x="271.0" y="58" width="105.5" height="222" rx="10" fill="#ffffff" fill-opacity=".03" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="305.8" cy="82" r="9" fill="#14123a" stroke="#b388ff" stroke-opacity=".7"/><line x1="305.8" y1="82" x2="311.2" y2="79.4" stroke="#b388ff" stroke-width="2"/>
+<g class="vu" style="animation-delay:-0.78s;animation-duration:0.74s">
+<rect x="337.8" y="231.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="337.8" y="221.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="337.8" y="211.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="337.8" y="201.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="337.8" y="191.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="337.8" y="181.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="337.8" y="171.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="337.8" y="161.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="337.8" y="151.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+</g>
+<rect x="303.8" y="100" width="4" height="140" rx="2" fill="#05040f"/>
+<g class="cap" style="animation-delay:0.24s"><rect x="292.8" y="135.0" width="26" height="14" rx="3" fill="#d9dbe8"/><rect x="292.8" y="141.0" width="26" height="2" fill="#b388ff"/></g>
+<text x="323.8" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#cfd6ff" letter-spacing="1">AI SECURITY</text>
+<rect x="388.5" y="58" width="105.5" height="222" rx="10" fill="#ffffff" fill-opacity=".03" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="423.2" cy="82" r="9" fill="#14123a" stroke="#7bffb2" stroke-opacity=".7"/><line x1="423.2" y1="82" x2="429.2" y2="82.3" stroke="#7bffb2" stroke-width="2"/>
+<g class="vu" style="animation-delay:-0.70s;animation-duration:0.68s">
+<rect x="455.2" y="231.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="221.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="211.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="201.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="191.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="181.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="171.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="161.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="151.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="455.2" y="141.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+<rect x="455.2" y="131.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+<rect x="455.2" y="121.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+</g>
+<rect x="421.2" y="100" width="4" height="140" rx="2" fill="#05040f"/>
+<g class="cap" style="animation-delay:0.36s"><rect x="410.2" y="107.0" width="26" height="14" rx="3" fill="#d9dbe8"/><rect x="410.2" y="113.0" width="26" height="2" fill="#7bffb2"/></g>
+<text x="441.2" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#cfd6ff" letter-spacing="1">SERVICENOW</text>
+<rect x="506.0" y="58" width="105.5" height="222" rx="10" fill="#ffffff" fill-opacity=".03" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="540.8" cy="82" r="9" fill="#14123a" stroke="#ffd166" stroke-opacity=".7"/><line x1="540.8" y1="82" x2="546.6" y2="80.5" stroke="#ffd166" stroke-width="2"/>
+<g class="vu" style="animation-delay:-0.18s;animation-duration:0.77s">
+<rect x="572.8" y="231.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="221.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="211.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="201.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="191.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="181.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="171.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="161.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="151.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="572.8" y="141.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+</g>
+<rect x="538.8" y="100" width="4" height="140" rx="2" fill="#05040f"/>
+<g class="cap" style="animation-delay:0.48s"><rect x="527.8" y="123.8" width="26" height="14" rx="3" fill="#d9dbe8"/><rect x="527.8" y="129.8" width="26" height="2" fill="#ffd166"/></g>
+<text x="558.8" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#cfd6ff" letter-spacing="1">JAVASCRIPT</text>
+<rect x="623.5" y="58" width="105.5" height="222" rx="10" fill="#ffffff" fill-opacity=".03" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="658.2" cy="82" r="9" fill="#14123a" stroke="#4cc9f0" stroke-opacity=".7"/><line x1="658.2" y1="82" x2="662.8" y2="78.1" stroke="#4cc9f0" stroke-width="2"/>
+<g class="vu" style="animation-delay:-0.74s;animation-duration:0.59s">
+<rect x="690.2" y="231.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="690.2" y="221.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="690.2" y="211.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="690.2" y="201.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="690.2" y="191.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="690.2" y="181.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="690.2" y="171.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="690.2" y="161.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+</g>
+<rect x="656.2" y="100" width="4" height="140" rx="2" fill="#05040f"/>
+<g class="cap" style="animation-delay:0.60s"><rect x="645.2" y="149.0" width="26" height="14" rx="3" fill="#d9dbe8"/><rect x="645.2" y="155.0" width="26" height="2" fill="#4cc9f0"/></g>
+<text x="676.2" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#cfd6ff" letter-spacing="1">C++ / JUCE</text>
+<rect x="741.0" y="58" width="105.5" height="222" rx="10" fill="#ffffff" fill-opacity=".03" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="775.8" cy="82" r="9" fill="#14123a" stroke="#ff6ec7" stroke-opacity=".7"/><line x1="775.8" y1="82" x2="781.7" y2="81.6" stroke="#ff6ec7" stroke-width="2"/>
+<g class="vu" style="animation-delay:-0.71s;animation-duration:0.96s">
+<rect x="807.8" y="231.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="221.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="211.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="201.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="191.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="181.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="171.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="161.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="151.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="807.8" y="141.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+<rect x="807.8" y="131.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+</g>
+<rect x="773.8" y="100" width="4" height="140" rx="2" fill="#05040f"/>
+<g class="cap" style="animation-delay:0.72s"><rect x="762.8" y="114.0" width="26" height="14" rx="3" fill="#d9dbe8"/><rect x="762.8" y="120.0" width="26" height="2" fill="#ff6ec7"/></g>
+<text x="793.8" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#cfd6ff" letter-spacing="1">PIANO</text>
+<rect x="858.5" y="58" width="105.5" height="222" rx="10" fill="#ffffff" fill-opacity=".03" stroke="#ffffff" stroke-opacity=".06"/>
+<circle cx="893.2" cy="82" r="9" fill="#14123a" stroke="#ffd166" stroke-opacity=".7"/><line x1="893.2" y1="82" x2="898.9" y2="80.1" stroke="#ffd166" stroke-width="2"/>
+<g class="vu" style="animation-delay:-0.73s;animation-duration:0.91s">
+<rect x="925.2" y="231.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="221.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="211.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="201.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="191.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="181.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="171.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="161.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="151.0" width="8" height="8.0" rx="1" fill="#7bffb2"/>
+<rect x="925.2" y="141.0" width="8" height="8.0" rx="1" fill="#ffd166"/>
+</g>
+<rect x="891.2" y="100" width="4" height="140" rx="2" fill="#05040f"/>
+<g class="cap" style="animation-delay:0.84s"><rect x="880.2" y="128.0" width="26" height="14" rx="3" fill="#d9dbe8"/><rect x="880.2" y="134.0" width="26" height="2" fill="#ffd166"/></g>
+<text x="911.2" y="266" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#cfd6ff" letter-spacing="1">PRODUCTION</text>
+</svg>
